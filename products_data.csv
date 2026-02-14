@@ -1,0 +1,31 @@
+product_id,product_name,category,subcategory,brand,price,stock,last_sold_date
+101,iPhone 14,Electronics,Smartphones,Apple,999.0,50,2024-11-11 23:15:20.631682
+102,MacBook Pro,Electronics,Laptops,Apple,2399.0,30,2024-10-07 23:15:20.631682
+103,Sony WH-1000XM4,Electronics,Headphones,Sony,349.0,100,2024-11-16 23:15:20.631682
+104,Apple Watch Series 7,Electronics,Smartwatches,Apple,399.0,20,2024-09-22 23:15:20.631682
+105,Nikon D3500,Electronics,Cameras,Nikon,649.0,25,2024-11-01 23:15:20.631682
+106,iPad Air,Electronics,Tablets,Apple,599.0,60,2024-11-06 23:15:20.631682
+107,Logitech MX Keys,Electronics,Keyboards,Logitech,99.0,80,2024-11-18 23:15:20.631682
+108,Logitech MX Master 3,Electronics,Mice,Logitech,99.0,150,2024-10-12 23:15:20.631682
+109,Dell UltraSharp,Electronics,Monitors,Dell,699.0,35,2024-08-23 23:15:20.631682
+110,HP LaserJet,Electronics,Printers,HP,199.0,40,2024-10-27 23:15:20.631682
+111,Almond Milk,Grocery,Dairy Alternatives,Almond Breeze,3.5,200,2024-10-17 23:15:20.631682
+112,Sourdough Bread,Grocery,Breads,Boudin Bakery,4.0,150,2024-10-02 23:15:20.631682
+113,Free-Range Eggs,Grocery,Eggs,Vital Farms,3.0,100,2024-10-12 23:15:20.631682
+114,Organic Butter,Grocery,Dairy,Kerrygold,5.0,75,2024-09-27 23:15:20.631682
+115,Cheddar Cheese,Grocery,Cheeses,Tillamook,6.0,50,2024-11-01 23:15:20.631682
+201,Granny Smith Apples,Grocery,Fruits,Granny Smith,1.5,90,2024-10-27 23:15:20.631682
+202,Navel Oranges,Grocery,Fruits,Sunkist,1.0,80,2024-10-22 23:15:20.631682
+203,Organic Chicken Breast,Grocery,Meat,Perdue,7.0,60,2024-10-07 23:15:20.631682
+204,Grounded Chicken,Grocery,Meat,Tyson,8.0,40,2024-11-06 23:15:20.631682
+205,Basmati Rice,Grocery,Grains,Tilda,2.0,120,2024-10-02 23:15:20.631682
+206,Organic Quinoa,Health & Beauty,Grains,Ancient Harvest,3.0,80,2024-09-22 23:15:20.631682
+207,Coconut Water,Health & Beauty,Beverages,Vita Coco,2.0,70,2024-10-02 23:15:20.631682
+208,Greek Yogurt,Health & Beauty,Dairy,Chobani,5.0,50,2024-09-12 23:15:20.631682
+209,Almonds,Health & Beauty,Nuts,Blue Diamond,10.0,90,2024-09-07 23:15:20.631682
+210,Dark Chocolate,Health & Beauty,Snacks,Ghirardelli,2.5,60,2024-09-02 23:15:20.631682
+211,T-shirt,Clothing,Tops,Nike,25.0,100,2024-08-28 23:15:20.631682
+212,Jeans,Clothing,Bottoms,Levi’s,40.0,80,2024-08-23 23:15:20.631682
+213,Sneakers,Clothing,Footwear,Adidas,75.0,150,2024-08-18 23:15:20.631682
+214,Hoodie,Clothing,Outerwear,Champion,50.0,200,2024-08-13 23:15:20.631682
+215,Sunglasses,Clothing,Accessories,Ray-Ban,150.0,70,2024-08-03 23:15:20.631682
